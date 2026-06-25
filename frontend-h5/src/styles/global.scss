@@ -1,0 +1,72 @@
+@import './variables.scss';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: $font-size-md;
+  color: $text-color;
+  background-color: $bg-color;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+// 通用页面样式
+.page {
+  min-height: 100vh;
+  background-color: $bg-color;
+}
+
+.page-content {
+  padding: $spacing-lg;
+}
+
+// 卡片样式
+.card {
+  background-color: $bg-color-white;
+  border-radius: $border-radius-md;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-md;
+  box-shadow: $box-shadow;
+}
+
+// 安全区域适配
+.safe-area-bottom {
+  padding-bottom: constant(safe-area-inset-bottom);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+// Vant 主题定制
+:root {
+  --van-primary-color: #{$primary-color};
+  --van-success-color: #{$success-color};
+  --van-warning-color: #{$warning-color};
+  --van-danger-color: #{$danger-color};
+  --van-text-color: #{$text-color};
+  --van-text-color-2: #{$text-color-2};
+  --van-text-color-3: #{$text-color-3};
+  --van-border-color: #{$border-color};
+  --van-active-color: #{$bg-color};
+  --van-background: #{$bg-color};
+  --van-background-2: #{$bg-color-white};
+}
